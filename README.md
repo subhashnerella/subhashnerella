@@ -4,7 +4,7 @@
 
 **Intelligent Health Lab, University of Florida** · I build AI that monitors, predicts and supports care in the ICU, from research to bedside.
 
-[![Website](https://img.shields.io/badge/Website-0021A5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.subhashnerella.com) [![Google Scholar](https://img.shields.io/badge/Scholar-722_citations-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=SH7bWKAAAAAJ&hl=en) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:subhashnerella@ufl.edu)
+[![Website](https://img.shields.io/badge/Website-0021A5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.subhashnerella.com) [![Google Scholar](https://img.shields.io/badge/Scholar-700%2B_citations-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=SH7bWKAAAAAJ&hl=en) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:subhashnerella@ufl.edu)
 
 </div>
 
@@ -15,7 +15,7 @@
 ### ⚡ At a glance
 
 - 🏥 Built an **AI-monitored ICU**: on-device models, data pipeline and clinician dashboards, **400+ patients, 100+ TB**
-- 📄 **38 papers · 722 citations · h-index 11**, including *Nature Communications*, *Scientific Reports* and *MICCAI*
+- 📄 **19 peer-reviewed publications · 700+ citations · h-index 11**, including *Nature Communications*, *Scientific Reports* and *MICCAI*
 - 🎓 **Instructor**, Medical AI (UF, 2026) · mentored **7 students** · editor at *Frontiers* · reviewer for MICCAI, *npj Digital Medicine*, IEEE JBHI
 - 💼 PhD in Biomedical Engineering (UF) · 3 years as a software engineer at Dassault Systèmes
 
