@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0021A5,100:00A3E0&height=180&section=header&text=Subhash%20Nerella,%20PhD&fontSize=46&fontColor=ffffff&desc=Clinical%20AI%20Researcher%20%7C%20ML%20Engineer&descAlignY=62&fontAlignY=38" width="100%" alt="Subhash Nerella, PhD" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0021A5,100:00A3E0&height=180&section=header&text=Subhash%20Nerella,%20PhD&fontSize=46&fontColor=ffffff&desc=Postdoctoral%20Associate%20%7C%20Clinical%20AI&descAlignY=62&fontAlignY=38" width="100%" alt="Subhash Nerella, PhD" />
 
-**Postdoctoral Associate, University of Florida** · I build AI that monitors, predicts and supports care in the ICU, from research to bedside.
+**Intelligent Health Lab, University of Florida** · I build AI that monitors, predicts and supports care in the ICU, from research to bedside.
 
 [![Website](https://img.shields.io/badge/Website-0021A5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.subhashnerella.com) [![Google Scholar](https://img.shields.io/badge/Scholar-722_citations-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=SH7bWKAAAAAJ&hl=en) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:subhashnerella@ufl.edu)
 
