@@ -23,8 +23,8 @@
 
 | Project | Highlights |
 |---|---|
-| 🛏️ **Intelligent ICU platform** | Bedside cameras + sensors with real-time edge AI, FastAPI/MongoDB backend, Next.js dashboards |
-| 📈 **APRICOT-M** | Real-time ICU acuity prediction with state-space models, 140k+ admissions · *Nature Comms '25* |
+| 🛏️ **[Intelligent ICU platform](https://github.com/subhashnerella/intelligent-icu-platform)** | Bedside cameras + sensors with real-time edge AI, FastAPI/MongoDB backend, Next.js dashboards · [**live demo**](https://subhashnerella.github.io/i2cu-clinician-ui/) |
+| 📈 **[APRICOT-M](https://github.com/iheallab/apricotM)** | Real-time ICU acuity prediction with state-space models, 140k+ admissions · *Nature Comms '25* |
 | 💬 **DeLLiriuM** | LLM that predicts delirium from EHR data across 195 hospitals · *Sci. Reports '25* |
 | 👁️ **Pain detection** | Swin-Transformer facial action units, running live on NVIDIA Jetson |
 
