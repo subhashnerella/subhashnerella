@@ -36,4 +36,21 @@
 
 ### 🛠️ Tech stack
 
-<p align="center"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,cpp,ts,react,nextjs,fastapi,mongodb,redis,docker,linux,gcp,git&perline=8" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, C++, TypeScript, React, Next.js, FastAPI, MongoDB, Redis, Docker, Linux, GCP, Git" /></p>
+<p align="center">
+<a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python" width="40" height="40" alt="Python" title="Python" /></a>
+<a href="https://pytorch.org"><img src="https://skillicons.dev/icons?i=pytorch" width="40" height="40" alt="PyTorch" title="PyTorch" /></a>
+<a href="https://www.tensorflow.org"><img src="https://skillicons.dev/icons?i=tensorflow" width="40" height="40" alt="TensorFlow" title="TensorFlow" /></a>
+<a href="https://scikit-learn.org"><img src="https://skillicons.dev/icons?i=sklearn" width="40" height="40" alt="scikit-learn" title="scikit-learn" /></a>
+<a href="https://opencv.org"><img src="https://skillicons.dev/icons?i=opencv" width="40" height="40" alt="OpenCV" title="OpenCV" /></a>
+<a href="https://isocpp.org"><img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++" title="C++" /></a>
+<a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" width="40" height="40" alt="TypeScript" title="TypeScript" /></a>
+<a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" width="40" height="40" alt="React" title="React" /></a>
+<a href="https://nextjs.org"><img src="https://skillicons.dev/icons?i=nextjs" width="40" height="40" alt="Next.js" title="Next.js" /></a>
+<a href="https://fastapi.tiangolo.com"><img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40" alt="FastAPI" title="FastAPI" /></a>
+<a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB" title="MongoDB" /></a>
+<a href="https://redis.io"><img src="https://skillicons.dev/icons?i=redis" width="40" height="40" alt="Redis" title="Redis" /></a>
+<a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" title="Docker" /></a>
+<a href="https://www.kernel.org"><img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux" title="Linux" /></a>
+<a href="https://cloud.google.com"><img src="https://skillicons.dev/icons?i=gcp" width="40" height="40" alt="Google Cloud" title="Google Cloud" /></a>
+<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" title="Git" /></a>
+</p>
