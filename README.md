@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0021A5,100:00A3E0&height=180&section=header&text=Subhash%20Nerella,%20PhD&fontSize=46&fontColor=ffffff&desc=Postdoctoral%20Associate%20%7C%20Clinical%20AI&descAlignY=62&fontAlignY=38" width="100%" alt="Subhash Nerella, PhD" />
+<img src="assets/banner.svg" width="100%" alt="Subhash Nerella, PhD. Postdoctoral Associate, Multimodal Clinical AI" />
 
 **Intelligent Health Lab, University of Florida** · I build AI that monitors, predicts and supports care in the ICU, from research to bedside.
 
@@ -37,5 +37,3 @@
 ### 🛠️ Tech stack
 
 <p align="center"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,cpp,ts,react,nextjs,fastapi,mongodb,redis,docker,linux,gcp,git&perline=8" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, C++, TypeScript, React, Next.js, FastAPI, MongoDB, Redis, Docker, Linux, GCP, Git" /></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A3E0,100:0021A5&height=100&section=footer" width="100%" alt="" />
